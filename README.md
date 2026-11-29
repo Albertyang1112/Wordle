@@ -2,7 +2,7 @@
 
 A full-stack Wordle-style word game built with Flask, MySQL, and plain JavaScript. Players get six tries to guess a random five-letter word. Players who sign in also get their stats saved: games played, wins, current and best streak, and a chart of how many guesses each win took.
 
-Built in September 2023.
+Built in July 2023.
 
 <!-- Add a screenshot or GIF of a game in progress and the stats popup here, e.g.
 ![Gameplay](docs/gameplay.gif) -->
